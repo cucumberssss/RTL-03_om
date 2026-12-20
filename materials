@@ -1,5 +1,5 @@
 ##C1
-
+```mermaid
 flowchart LR
     Client["Клиент / Мобильное приложение"]
     POS["Кассир / POS-терминал"]
