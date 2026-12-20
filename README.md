@@ -23,4 +23,4 @@
 
 ## Разработчику
 
-[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md)
+[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md) [Схемы C1, C2 и Sequence](С1,C2,Sequence.md)
