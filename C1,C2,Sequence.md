@@ -1,4 +1,4 @@
-##C1
+C1
 ```mermaid
 flowchart LR
     Client["Клиент / Мобильное приложение"]
@@ -14,7 +14,7 @@ flowchart LR
     Sys -->|"уведомления о событиях: вступление, крупные списания"| CRM
     Sys -->|"карточка группы, история событий для споров"| Support
 ```
-##C2
+C2
 
 ```mermaid
 flowchart TB
@@ -34,7 +34,7 @@ flowchart TB
     Balance -->|"запись операции"| DB
 ```
 
-##Sequence
+Sequence - cписание бонусов на POS
 
 ```mermaid
 sequenceDiagram
